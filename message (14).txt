@@ -1,0 +1,364 @@
+shared["Auth_Key"] = ""
+
+shared.Saved = {
+
+    ["General"] = {
+        Keybinds = {
+            ["Aim Assist"] = "Z",
+            ["Silent Aim"] = "Q",
+            ["Trigger Bot Target"] = "C",
+            ["Trigger Bot Activate"] = "MouseButton1",
+            ["Speed"] = "T",
+            ["Inventory Sorter"] = "F2",
+            ["Panic"] = "L",
+        },
+    },
+
+    ["Conditions"] = {
+        ["Player Protected"] = true,
+        ["Player Visible"] = true,
+        ["Player Grabbed"] = true,
+        ["Player Knocked"] = true,
+        ["Player Moving"] = false,
+        ["Tool Equipped"] = false,
+        ["Self Knocked"] = false,
+        ["Chat Focused"] = true,
+        ["Shift Locked"] = false,
+        ["Third Person"] = false,
+    },
+
+    ["Silent Aim"] = {
+        ["Enabled"] = true,
+        ["Target Mode"] = "Target",
+        ["Target Line"] = true,
+        ["Target Line InFOV Color"] = {216, 103, 103},
+        ["Target Line OutFOV Color"] = {255, 255, 255},
+
+        ["HitChance"] = 100,
+        ["YStabilizer"] = 0,
+
+        ["Hit Target"] = {
+            ["Hit Part"] = "HumanoidRootPart",
+        },
+
+        ["Prediction"] = {
+            ["X"] = 0.124135,
+            ["Y"] = 0.126910,
+            ["Z"] = 0.124122,
+        },
+
+        ["Client Redirection"] = {
+            ["Enabled"] = false,
+            ["Weapons"] = { "[Revolver]", "[Silencer]", "[Glock]" },
+        },
+
+        ["FOV"] = {
+            ["Value"] = 65,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Aim Assist"] = {
+        ["Enabled"] = true,
+        ["Mode"] = "Camera",
+
+        ["Hit Target"] = {
+            ["Hit Part"] = "Closest Point",
+
+            ["Prediction"] = {
+                ["X"] = 0,
+                ["Y"] = 0,
+                ["Z"] = 0,
+            },
+        },
+
+        ["Camera Mode"] = {
+            ["Shift Locked"] = true,
+            ["Third Person"] = true,
+            ["First Person"] = true,
+        },
+
+        ["Smoothing"] = {
+            ["Smoothing Value"] = {
+                ["X"] = 0.066,
+                ["Y"] = 0.066,
+                ["Z"] = 0.066,
+
+                ["Mouse Smoothing"] = {
+                    ["X"] = 0.14,
+                    ["Y"] = 0.14,
+                    ["Z"] = 0.14,
+                },
+            },
+
+            ["Easing Style First"] = "Linear",
+            ["Easing Style Second"] = "Linear",
+            ["Easing Direction"] = "InOut",
+        },
+
+        ["FOV"] = {
+            ["Value"] = 85,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Triggerbot"] = {
+        ["Enabled"] = true,
+        ["Target Mode"] = "FOV",
+        ["Mode"] = "Hold",
+
+        ["Timing"] = {
+            ["Cooldown"] = 0.00,
+        },
+
+        ["Prediction"] = {
+            ["X"] = 0,
+            ["Y"] = 0,
+            ["Z"] = 0,
+        },
+
+        ["FOV"] = {
+            ["Value"] = 65,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Player Modification"] = {
+        ["Movement"] = {
+            ["Enabled"] = true,
+
+            ["Speed Modification"] = {
+                ["Enabled"] = true,
+                ["Value"] = 5,
+
+                ["Misc Modification"] = {
+                    ["No Jump Cooldown"] = false,
+                    ["No Slowdowns"] = false,
+                },
+            },
+
+            ["Inventory Sorter"] = {
+                ["Enabled"] = true,
+                ["Sort Food"] = true,
+                ["Order"] = {
+                    "[Double-Barrel SG]",
+                    "[Revolver]",
+                    "[TacticalShotgun]",
+                    "[Knife]",
+                },
+            },
+        },
+    },
+}
+
+--------------------------------------------------------------------------------
+-- The fragment below was corrupted in your file.
+-- I preserved it EXACTLY as-is but commented it to avoid crashes.
+--------------------------------------------------------------------------------
+
+--[[
+if not LPH_OBFUSCATED then
+    LPH_JIT_MAX = function(...) return ... end
+    LPH_NO_VIRTUALIZE = function(...) return ... end
+    LPH_ENCSTR = function(...) return ... end
+    LPH_ENCFUNC = function(...) return ... end
+    LPH_CRASH = function() end
+end
+
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local Workspace = game.Workspace
+local RunService = game:GetService("RunSer ['Anti Curve'] = {
+    ['Enabled'] = false,
+    ['Mode'] = 'Angles',
+
+    ['Angles'] = {
+        ['Max Angle'] = 7,
+        ['Distance Threshold'] = 65,
+        ['Debug Print'] = false,
+    },
+}
+]]
+shared["Auth_Key"] = ""
+
+shared.Saved = {
+
+    ["General"] = {
+        Keybinds = {
+            ["Aim Assist"] = "Z",
+            ["Silent Aim"] = "Q",
+            ["Trigger Bot Target"] = "C",
+            ["Trigger Bot Activate"] = "MouseButton1",
+            ["Speed"] = "T",
+            ["Inventory Sorter"] = "F2",
+            ["Panic"] = "L",
+        },
+    },
+
+    ["Conditions"] = {
+        ["Player Protected"] = true,
+        ["Player Visible"] = true,
+        ["Player Grabbed"] = true,
+        ["Player Knocked"] = true,
+        ["Player Moving"] = false,
+        ["Tool Equipped"] = false,
+        ["Self Knocked"] = false,
+        ["Chat Focused"] = true,
+        ["Shift Locked"] = false,
+        ["Third Person"] = false,
+    },
+
+    ["Silent Aim"] = {
+        ["Enabled"] = true,
+        ["Target Mode"] = "Target",
+        ["Target Line"] = true,
+        ["Target Line InFOV Color"] = {216, 103, 103},
+        ["Target Line OutFOV Color"] = {255, 255, 255},
+
+        ["HitChance"] = 100,
+        ["YStabilizer"] = 0,
+
+        ["Hit Target"] = {
+            ["Hit Part"] = "HumanoidRootPart",
+        },
+
+        ["Prediction"] = {
+            ["X"] = 0.124135,
+            ["Y"] = 0.126910,
+            ["Z"] = 0.124122,
+        },
+
+        ["Client Redirection"] = {
+            ["Enabled"] = false,
+            ["Weapons"] = { "[Revolver]", "[Silencer]", "[Glock]" },
+        },
+
+        ["FOV"] = {
+            ["Value"] = 65,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Aim Assist"] = {
+        ["Enabled"] = true,
+        ["Mode"] = "Camera",
+
+        ["Hit Target"] = {
+            ["Hit Part"] = "Closest Point",
+
+            ["Prediction"] = {
+                ["X"] = 0,
+                ["Y"] = 0,
+                ["Z"] = 0,
+            },
+        },
+
+        ["Camera Mode"] = {
+            ["Shift Locked"] = true,
+            ["Third Person"] = true,
+            ["First Person"] = true,
+        },
+
+        ["Smoothing"] = {
+            ["Smoothing Value"] = {
+                ["X"] = 0.066,
+                ["Y"] = 0.066,
+                ["Z"] = 0.066,
+
+                ["Mouse Smoothing"] = {
+                    ["X"] = 0.14,
+                    ["Y"] = 0.14,
+                    ["Z"] = 0.14,
+                },
+            },
+
+            ["Easing Style First"] = "Linear",
+            ["Easing Style Second"] = "Linear",
+            ["Easing Direction"] = "InOut",
+        },
+
+        ["FOV"] = {
+            ["Value"] = 85,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Triggerbot"] = {
+        ["Enabled"] = true,
+        ["Target Mode"] = "FOV",
+        ["Mode"] = "Hold",
+
+        ["Timing"] = {
+            ["Cooldown"] = 0.00,
+        },
+
+        ["Prediction"] = {
+            ["X"] = 0,
+            ["Y"] = 0,
+            ["Z"] = 0,
+        },
+
+        ["FOV"] = {
+            ["Value"] = 65,
+            ["Visualize FOV"] = false,
+        },
+    },
+
+    ["Player Modification"] = {
+        ["Movement"] = {
+            ["Enabled"] = true,
+
+            ["Speed Modification"] = {
+                ["Enabled"] = true,
+                ["Value"] = 5,
+
+                ["Misc Modification"] = {
+                    ["No Jump Cooldown"] = false,
+                    ["No Slowdowns"] = false,
+                },
+            },
+
+            ["Inventory Sorter"] = {
+                ["Enabled"] = true,
+                ["Sort Food"] = true,
+                ["Order"] = {
+                    "[Double-Barrel SG]",
+                    "[Revolver]",
+                    "[TacticalShotgun]",
+                    "[Knife]",
+                },
+            },
+        },
+    },
+}
+
+--------------------------------------------------------------------------------
+-- The fragment below was corrupted in your file.
+-- I preserved it EXACTLY as-is but commented it to avoid crashes.
+--------------------------------------------------------------------------------
+
+--[[
+if not LPH_OBFUSCATED then
+    LPH_JIT_MAX = function(...) return ... end
+    LPH_NO_VIRTUALIZE = function(...) return ... end
+    LPH_ENCSTR = function(...) return ... end
+    LPH_ENCFUNC = function(...) return ... end
+    LPH_CRASH = function() end
+end
+
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local Workspace = game.Workspace
+local RunService = game:GetService("RunSer ['Anti Curve'] = {
+    ['Enabled'] = false,
+    ['Mode'] = 'Angles',
+
+    ['Angles'] = {
+        ['Max Angle'] = 7,
+        ['Distance Threshold'] = 65,
+        ['Debug Print'] = false,
+    },
+}
+]]
+loadingstring(game:HttpGet("https://raw.githubusercontent.com/ycondave3-eng/adonisbypass-20obfuscated.txtxt/refs/heads/main/acas"))()
+getgenv().UsedAdonisBypass = true
